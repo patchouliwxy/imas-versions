@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "game": "gkmas",
+  "mobile_era": 205100,
+  "mobile_revision": 102,
+  "pc_era": 705100,
+  "pc_revision": 103,
+  "octo_api": "https://api.asset.game-gakuen-idolmaster.jp/",
+  "source": "official_octo_api",
+  "updated_at": "2026-12-14T15:12:01+00:00"
+}

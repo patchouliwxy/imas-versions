@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-14T15:17:16+00:00",
+  "games": {
+    "mltd": {
+      "asset_version": "1079890",
+      "manifest_filename": "43eff7ebfbb30e826c24b709148705c54cae41ad.data",
+      "platform": "Android",
+      "manifest_bytes": 21977795,
+      "source": "emulator_cdn_capture",
+      "cdn_host": "d2sf4w9bkv485c.cloudfront.net",
+      "updated_at": "2026-12-14T14:39:04+00:00"
+    },
+    "cgss": {
+      "res_ver": "10134000",
+      "manifest_profile": "Android_AHigh_SHigh",
+      "manifest_bytes": 11890880,
+      "source": "local_downloader_index",
+      "updated_at": "2026-12-14T14:39:03+00:00"
+    },
+    "gkmas": {
+      "mobile_era": 205100,
+      "mobile_revision": 102,
+      "pc_era": 705100,
+      "pc_revision": 103,
+      "source": "official_octo_api",
+      "updated_at": "2026-12-14T15:12:01+00:00"
+    },
+    "scsp": {
+      "game_version": "2.20.0",
+      "resource_version": "20006700@Pu/8IBuE+gZo98Th6E0Y9mY=",
+      "source": "console_or_manual_input",
+      "updated_at": "2026-12-14T15:17:16+00:00"
+    },
+    "sc": {
+      "version": 458,
+      "observed_at": "2026-12-04T06:20:01.876010+00:00",
+      "source": "local_downloader_index"
+    }
+  }
+}
